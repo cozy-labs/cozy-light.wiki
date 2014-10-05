@@ -8,7 +8,22 @@ Porting your own HTML5 apps for Cozy Light is quite simple. Once your app is dev
 
 ### Manifest
 
+Here is the manifest I used to port [CrappyBird](https://github.com/frankrousseau/CrappyBird) (an app I didn't develop) to Cozy Light 
 
+```json
+{
+  "name": "crappy-bird",
+  "type": "static",
+  "displayName": "Crappy Bird",
+  "version": "1.0.0",
+  "description": "Flappy-bird html5 clone",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/frankrousseau/CrappyBird.git"
+  },
+  "main": "index.html"
+}
+```
 
 ### Recommended technologies
 
