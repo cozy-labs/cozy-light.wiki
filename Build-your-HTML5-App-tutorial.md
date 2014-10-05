@@ -35,18 +35,21 @@ Here is a sample of app that syncs with the Cozy Light database and that display
 
 ```javascript
 PouchDB.sync('mydb', 'http://' + window.location.host + '/db/cozy', {live: true})
+
   .on('change', function (info) {
     console.log("change occured:");
     console.log(info);
+
   }).on('uptodate', function (info) {
     console.log("uptodate !");
     db.query('event/all', function(err, results) {
       $("#events").html(null);
-        for(result in results.rows) {
-          event = results.rows[result]
-          $("#events").append('<p>' + event.value.start + '</p>');
-        }
-      });
+      for(result in results.rows) {
+        event = results.rows[result]
+        $("#events").append('<p>' + event.value.start + '</p>');
+      }
+    });
+
   }).on('error', function (err) {
     console.log("error...");
     console.log(err);
