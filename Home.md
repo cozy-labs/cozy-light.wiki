@@ -1,0 +1,30 @@
+Welcome to the Cozy Light wiki! You will find here assistance and explanation on how to augment your Cozy Light via plugins or apps.
+
+# Apps
+
+## Classic Application
+
+It's a client/server app that uses PouchDB as a database storage. There the application used the database given by the platform to store data. They are more complex than HTML5 apps, but it can provide more capabilities like sending email or indexation. It supports only Node.js applications.
+
+[Build your Classic App tutorial]
+
+## HTML5 Applications
+
+They are serverless applications. They are only made of static files (HTML, JS, images, etc.). It can be games or app embedding a PouchDB instance that replicates data from the Cozy Light main database. They are the easiest application to develop.
+
+[Build your HTML5 App tutorial]
+
+## Dockers one (WIP, coming soon)
+
+# Plugins
+
+Plugins allow to extend your Cozy Light capabilities by adding feature like authentication, REST API to access to the PouchDB instance, etc. 
+The aim is to make Cozy Light highly customisable, so it could fit with many needs. Usage exemple:
+
+* Simple reverse proxy for your apps.
+* Full Featured Personal cloud
+* Video games console
+* File storage
+* ...
+
+[Build your Plugin]
