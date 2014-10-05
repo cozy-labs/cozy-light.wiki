@@ -29,7 +29,9 @@ All fields seem self-explicit to us, but let us know if you need more info about
 
 ### Persistence
 
-You can save data into your Cozy Light by using [PouchDB](http://pouchdb.com/) in your app. It will require that you add the [Express PouchDB plugin](https://github.com/cozy-labs/cozy-light-express-pouchdb) to your Cozy Light. Once ther
+You can save data into your Cozy Light by using [PouchDB](http://pouchdb.com/) in your app. It will require that you add the [Express PouchDB plugin](https://github.com/cozy-labs/cozy-light-express-pouchdb) to your Cozy Light. 
+
+Here is a sample of app that syncs with the Cozy Light database and that displays all event objects stored in the database:
 
 ```javascript
 PouchDB.sync('mydb', 'http://' + window.location.host + '/db/cozy', {live: true})
