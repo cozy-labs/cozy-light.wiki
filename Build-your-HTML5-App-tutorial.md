@@ -33,27 +33,22 @@ You can save data into your Cozy Light by using [PouchDB](http://pouchdb.com/) i
 
 ```
 PouchDB.sync('mydb', 'http://' + window.location.host + '/db/cozy', {live: true})
-          .on('change', function (info) {
-            console.log("change occured:");
-            console.log(info);
-            // handle change
-          }).on('complete', function (info) {
-            console.log("complete !");
-            console.log(info);
-            // handle complete
-          }).on('uptodate', function (info) {
-            console.log("uptodate !");
-            db.query('event/all', function(err, results) {
-              $("#events").html(null);
-              for(result in results.rows) {
-                  event = results.rows[result]
-                  $("#events").append('<p>' + event.value.start + '</p>');
-              }
-            });
-          }).on('error', function (err) {
-            console.log("error...");
-            console.log(err);
-          });
+  .on('change', function (info) {
+    console.log("change occured:");
+    console.log(info);
+  }).on('uptodate', function (info) {
+    console.log("uptodate !");
+    db.query('event/all', function(err, results) {
+      $("#events").html(null);
+        for(result in results.rows) {
+          event = results.rows[result]
+          $("#events").append('<p>' + event.value.start + '</p>');
+        }
+      });
+  }).on('error', function (err) {
+    console.log("error...");
+    console.log(err);
+  });
 ```
 
 ### Recommended technologies
