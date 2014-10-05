@@ -13,15 +13,14 @@ Here is the manifest I used to port [CrappyBird](https://github.com/frankroussea
 ```json
 {
   "name": "crappy-bird",
-  "type": "static",
   "displayName": "Crappy Bird",
-  "version": "1.0.0",
   "description": "Flappy-bird html5 clone",
+  "version": "1.0.0",
+  "type": "static",
   "repository": {
     "type": "git",
     "url": "https://github.com/frankrousseau/CrappyBird.git"
-  },
-  "main": "index.html"
+  }
 }
 ```
 
