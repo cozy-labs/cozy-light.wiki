@@ -1,0 +1,1 @@
+If you want additional details, ask to the community : https://forum.cozy.io
