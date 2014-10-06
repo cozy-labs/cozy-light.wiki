@@ -2,22 +2,29 @@
 
 ## Description
 
-A plugin is a simple node.js lib that modifies the Cozy Light main server configuration.
+A plugin is a simple node.js lib that modifies the Cozy Light main server configuration and save data to the configuration file.
 
 ## Available functions
 
 **Mandatory**
 
-* configure(options, config, program) : It's the function loaded when Cozy Light starts. There you can save parameters given by the Cozy Light platform. 
+* configure(options, config, program): It's the function loaded when Cozy Light starts. There you can save parameters given by the Cozy Light platform. 
   * `options` contains one field: config_path that give the path of the configuration file.
   * `config` is the Cozy Light config file values.
   * `program` is the Commander instance use to manage the command lines parameters.
 
 **Optional**
 
-* configureAppServer
-* getTemplate
-* onExit(options, config, callback)
+* `configureAppServer(app, config, routes, callback)`: Allows the plugin to modify the main Express server that handles proxying and dashboard rendering.
+  * `app` is the Express application.
+  * `config` is the Cozy Light config file values.
+  * `routes` is the routing table of the proxy that links a name to a port.
+  * `callback` function to call to end the configuration.
+
+* `getTemplate()`: Return plugin data to display in the Cozy Light main dashboard.
+* `onExit(options, config, callback)`: This function is called on the Cozy Light termination and requires the `callback` to be called.
+  * `options` contains one field: config_path that give the path of the configuration file.
+  * `config` is the Cozy Light config file values.
 
 ## Manifest
 
