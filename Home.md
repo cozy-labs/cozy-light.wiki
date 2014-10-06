@@ -30,3 +30,8 @@ The aim is to make Cozy Light highly customisable, so it could fit with many nee
 * ...
 
 [[Build your Plugin]]
+
+
+# Resources
+
+[Install Node.js on the Raspberry Pi Tutorial](http://raspberryalphaomega.org.uk/2014/06/11/installing-and-using-node-js-on-raspberry-pi/)
