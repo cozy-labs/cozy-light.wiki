@@ -18,6 +18,8 @@ They are serverless applications. They are only made of static files (HTML, JS, 
 
 They are apps running via a Docker container. It requires that your Cozy Light has enough rights to use your Docker instance. That apps can be written with any language and use any database you want. The drawbacks are that they do not share a database and that this configuration is not lightweight anymore.
 
+[[Build your Docker App tutorial]]
+
 # Plugins
 
 Plugins allow to extend your Cozy Light capabilities by adding feature like authentication, REST API to access to the PouchDB instance, etc. 
