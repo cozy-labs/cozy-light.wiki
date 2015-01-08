@@ -7,7 +7,7 @@ Building your own app for Cozy Light is almost like building a Node.js app based
 ```javascript
 var express = require('express');
 
-module.exports = function (options, callback) {
+module.exports.start = function (options, callback) {
   var port = options.port || process.env.PORT || 9104;
   var host = options.host || process.env.HOST || '127.0.0.1';
 
@@ -18,3 +18,5 @@ module.exports = function (options, callback) {
   });
 }
 ```
+
+This is how should look your main file. As you understand, once you're done with the start function, you're done with the Express app writing.
