@@ -24,7 +24,7 @@ This is how should look your main file. As you understand, once you're done with
 
 ## Simple app with shared persistence
 
-What is cool with Cozy Light, is that every apps share the same database. That way, they can communicate each other. The database is given trough the options of the start function. It's a [PouchDB](http://pouchdb.com) database.
+What is cool with Cozy Light, is that every apps share the same database. That way, they can communicate each other. The database is given trough the options of the start function. It's a [PouchDB](http://pouchdb.com) database instance.
 
 ```javascript
 var express = require('express');
