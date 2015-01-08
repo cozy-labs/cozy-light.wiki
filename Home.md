@@ -100,8 +100,11 @@ Actions performed on app uninstallation:
 
 ### Loading
 
+*TODO*
+
 ### Configuration changes
 
+*TODO*
 
 ## Configuration file
 
