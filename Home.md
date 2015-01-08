@@ -93,6 +93,7 @@ Configuration got entries for apps, plugins and attributes. Here is an exemple o
 
 ```json
 {
+  "port": 80,
   "apps": {
     "cozy-labs/webmail": {
       "name": "webmail",
