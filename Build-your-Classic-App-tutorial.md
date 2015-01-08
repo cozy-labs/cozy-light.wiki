@@ -71,3 +71,39 @@ If you want to build very small apps previous options are enough. But if you wan
 [Javascript Template](https://github.com/cozy-labs/cozy-light-template)
 
 [Coffeescript Template](https://github.com/cozy-labs/cozy-light-template-coffee)
+
+# Manifest
+
+Once your app properly coded add a proper NPM manifest:
+
+```json
+{
+  "name": "cozy-light-template",
+  "displayName": "Template",
+  "type": "classic",
+  "version": "1.0.0",
+  "description": "A template project for Cozy applications written in JavaScript",
+  "engines": [
+    "node = 0.10.x"
+  ],
+  "bin": {
+    "template": "bin/template"
+  },
+  "main": "server.js",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cozy-labs/cozy-light-template.git"
+  },
+  "main": "server.js",
+  "dependencies": {
+    "americano": "0.3.11",
+    "americano-cozy-pouchdb": "0.3.18",
+    "path-extra": "^0.3.0"
+  },
+  "devDependencies": {  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
+```
