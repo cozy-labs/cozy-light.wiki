@@ -20,3 +20,8 @@ module.exports.start = function (options, callback) {
 ```
 
 This is how should look your main file. As you understand, once you're done with the start function, you're done with the Express app writing.
+
+
+## Simple app with shared persistence
+
+What is cool with Cozy Light, is that every apps share the same database. That way, they can communicate each other. To database is given trough the options. It's a [PouchDB](http://pouchdb.com) database.
