@@ -38,7 +38,7 @@ module.exports.start = function (options, callback) {
   app.get('/', function (req, res) { res.send('Hello world!'); });
 
 
-  app.get('/data/:id', function (req, res) { 
+  app.get('/data/:id', function (req, res, next) { 
     db.get(req.params.id, function (err, doc) {
        if (err) {
          next(err);
@@ -48,7 +48,7 @@ module.exports.start = function (options, callback) {
     });    
   });
 
-  app.post('/data', function (req, res, err) { 
+  app.post('/data', function (req, res, next) { 
     db.post(req.body, function (err, doc) {
        if (err) {
          next(err);
