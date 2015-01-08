@@ -60,7 +60,17 @@ echo 'PATH=$PATH:/opt/node/bin' > /etc/profile.d/node.sh
 
 ### Installation / Uninstallation
 
-*TODO*
+Actions performed on app installation:
+
+* Clone of the Github repository via NPM
+* Fetch of dependencies via NPM
+* Module is located in ~/.cozy-light/node_modules
+* Update of the configuration file by adding an entry for the app with the manifest information
+
+Actions performed on app uninstallation:
+
+* Deletion of the module repository via NPM uninstall command.
+* Removal of the app information from the configuration file.
 
 ### Start and Stop
 
@@ -74,8 +84,35 @@ echo 'PATH=$PATH:/opt/node/bin' > /etc/profile.d/node.sh
 
 ### Configuration changes
 
-*TODO*
 
 ## Configuration file
 
-*TODO*
+### Example
+
+Configuration got entries for apps, plugins and attributes. Here is an exemple of configuration file with one app, one plugin and one attribute:
+
+```json
+{
+  "apps": {
+    "cozy-labs/webmail": {
+      "name": "webmail",
+      "displayName": "Webmail",
+      "version": "0.6.8",
+      "description": "Emails Web Client based on Node.js and React.js",
+      "type": "classic"
+    }
+  },
+  "plugins": {
+    "cozy-labs/cozy-light-simple-dashboard": {
+      "name": "cozy-light-simple-dashboard",
+      "displayName": "Simple Dashboard",
+      "version": "0.1.0",
+      "description": "Minimalist dashboard for Cozy Light."
+    }
+  }
+}
+```
+
+### Changes
+
+On a configuration file change (detected via `fs.watch`), the platform is restarted.
