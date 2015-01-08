@@ -63,3 +63,7 @@ module.exports.start = function (options, callback) {
   });
 }
 ```
+
+## Recommended Canevas
+
+If you want to build very small apps previous options are enough. But if you want to build a full featured single-page app we recommend you to use our canvas based on [Backbone.js](http://backbonejs.org) for the frontend and [Americano](https://github.com/cozy/americano) a thrin wrapper around Express to make the Cozy app development easier.
