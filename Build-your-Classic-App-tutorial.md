@@ -1,0 +1,20 @@
+# Build your Cozy App
+
+## Simple app
+
+Building your own app for Cozy Light is almost like building a Node.js app based on Express. It just requires one function in your main file. That functions receive port and host on which to listen in paremeters. It should notify that server is started by sending back the `app` and `server` variables to the call function.
+
+```javascript
+var express = require('express');
+
+module.exports = function (options, callback) {
+  var port = options.port || process.env.PORT || 9104;
+  var host = options.host || process.env.HOST || '127.0.0.1';
+
+  var app = express();
+  app.get('/', function (req, res) { res.send('Hello world!'); });
+  var server = app.listen(port, host, function () {
+      callback(null, app, server);
+  });
+}
+```
