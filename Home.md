@@ -8,6 +8,8 @@ It's a client/server app that uses PouchDB as a database storage. There the appl
 
 [[Build your Classic App tutorial]]
 
+[[Port your Cozy App to Cozy Light]]
+
 ## HTML5 Applications
 
 They are serverless applications. They are only made of static files (HTML, JS, images, etc.). It can be games or app embedding a PouchDB instance that replicates data from the Cozy Light main database. They are the easiest application to develop.
