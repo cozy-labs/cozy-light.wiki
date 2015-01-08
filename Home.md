@@ -58,6 +58,8 @@ echo 'PATH=$PATH:/opt/node/bin' > /etc/profile.d/node.sh
 
 ## Apps
 
+*Following information are only true for classical apps.*
+
 ### Installation / Uninstallation
 
 Actions performed on app installation:
@@ -74,13 +76,27 @@ Actions performed on app uninstallation:
 
 ### Start and Stop
 
-*TODO*
+An app is started via its `index.start` method. Here are the given parameters:
+
+* db: It's the PouchDB database, that way apps share the same datastore.
+* port: the port on which app will listen (generated automatically by the platform with simple incrementation).
+* silent: Set to true to make the app logging silent if the app supports that option.
 
 ## Plugins
 
 ### Loading
 
-*TODO*
+Actions performed on plugin installation:
+
+* Clone of the Github repository via NPM
+* Fetch of dependencies via NPM
+* Module is located in ~/.cozy-light/node_modules
+* Update of the configuration file by adding an entry for the plugin with the manifest information
+
+Actions performed on app uninstallation:
+
+* Deletion of the module repository via NPM uninstall command.
+* Removal of the plugin information from the configuration file.
 
 ### Configuration changes
 
