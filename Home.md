@@ -80,7 +80,7 @@ Actions performed on app uninstallation:
 
 ### Start and Stop
 
-An app is started via its `index.start` method. Here are the given parameters:
+An app is started via module main method. Here are the given parameters:
 
 * db: It's the PouchDB database, that way apps share the same datastore.
 * port: the port on which app will listen (generated automatically by the platform with simple incrementation).
