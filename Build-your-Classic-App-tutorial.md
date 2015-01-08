@@ -25,3 +25,41 @@ This is how should look your main file. As you understand, once you're done with
 ## Simple app with shared persistence
 
 What is cool with Cozy Light, is that every apps share the same database. That way, they can communicate each other. To database is given trough the options. It's a [PouchDB](http://pouchdb.com) database.
+
+```javascript
+var express = require('express');
+
+module.exports.start = function (options, callback) {
+  var port = options.port || process.env.PORT || 9104;
+  var host = options.host || process.env.HOST || '127.0.0.1';
+  var db = options.db;
+
+  var app = express();
+  app.get('/', function (req, res) { res.send('Hello world!'); });
+
+
+  app.get('/data/:id', function (req, res) { 
+    db.get(req.params.id, function (err, doc) {
+       if (err) {
+         next(err);
+       } else {
+         res.send(doc); 
+       }
+    });    
+  });
+
+  app.post('/data', function (req, res, err) { 
+    db.post(req.body, function (err, doc) {
+       if (err) {
+         next(err);
+       } else {
+         res.status(201).send(doc); 
+       }
+    });    
+  });
+
+  var server = app.listen(port, host, function () {
+      callback(null, app, server);
+  });
+}
+```
