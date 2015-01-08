@@ -84,7 +84,7 @@ An app is started via its `index.start` method. Here are the given parameters:
 
 ## Plugins
 
-### Loading
+### Install / Uninstall
 
 Actions performed on plugin installation:
 
@@ -97,6 +97,8 @@ Actions performed on app uninstallation:
 
 * Deletion of the module repository via NPM uninstall command.
 * Removal of the plugin information from the configuration file.
+
+### Loading
 
 ### Configuration changes
 
