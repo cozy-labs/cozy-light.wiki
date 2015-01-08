@@ -2,7 +2,10 @@ Porting your app to Cozy Light requires two basic operations:
 
 * Change `americano-cozy` plugin to `americano-cozy-pouchdb`
 * The change should be done in the `package.json` file, in the Americano config file and in the models requirements.
-* Oncde done, create a start function in your main module:
+* Add two fields to manifest:
+    * displayName: the name displayed in the dashboard
+    * type: put "classic" in this field
+* Oncee done, create a start function in your main module:
 
 
 ```javascript
