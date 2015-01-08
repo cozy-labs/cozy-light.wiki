@@ -1,4 +1,4 @@
-# Build your Cozy App
+# Build your Cozy Light Classic App
 
 ## Simple app
 
