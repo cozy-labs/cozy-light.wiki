@@ -40,19 +40,14 @@ The aim is to make Cozy Light highly customisable, so it could fit with many nee
 
 ## Raspberry Pi installation of Node.js
 
-[Install Node.js on the Raspberry Pi Tutorial](http://raspberryalphaomega.org.uk/2014/06/11/installing-and-using-node-js-on-raspberry-pi/)
+[Install Node.js on the Raspberry Pi Tutorial](http://node-arm.herokuapp.com/)
 
 To make it short:
 
 ```bash
-sudo su -
-cd /opt
-wget http://nodejs.org/dist/v0.10.26/node-v0.10.26-linux-arm-pi.tar.gz
-tar xvzf node-v0.10.26-linux-arm-pi.tar.gz
-ln -s node-v0.10.26-linux-arm-pi node
-chmod a+rw /opt/node/lib/node_modules
-chmod a+rw /opt/node/bin
-echo 'PATH=$PATH:/opt/node/bin' > /etc/profile.d/node.sh
+wget http://node-arm.herokuapp.com/node_0.10.34.deb
+sudo dpkg -i node_latest_armhf.deb
+node -v
 ```
 
 
